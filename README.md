@@ -25,9 +25,10 @@ part. The certificate is available there once you reach the passing threshold.
 - For a private GitHub repository, grant `mattiluukkainen` collaborator access.
 - Part 0 exercises 0.1–0.3 are readings. The links in [Part 0](part0/) show
   what to read and where to find the three diagrams.
-- Part 3 exercises 3.10, 3.11, and 3.21 require a live deployment. A live URL
-  is pending. Follow the [Part 3 hosting steps](part3/README.md#host-the-service-on-render),
-  verify the deployed app, and add its URL here before claiming those exercises.
+- Part 3 exercises 3.10, 3.11, and 3.21 require a live deployment. They are
+  not deployed and are not claimed in the submission. The
+  [Part 3 hosting steps](part3/README.md#host-the-service-on-render) describe
+  how to deploy the app.
 
 ## Running
 
