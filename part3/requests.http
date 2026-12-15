@@ -1,0 +1,44 @@
+@baseUrl = http://localhost:3001
+
+### List contacts
+GET {{baseUrl}}/api/persons
+
+### Phonebook count and timestamp
+GET {{baseUrl}}/info
+
+### Add a contact
+# @name createPerson
+POST {{baseUrl}}/api/persons
+Content-Type: application/json
+
+{
+  "name": "Test Contact",
+  "number": "040-1234567"
+}
+
+### Fetch the newly created contact
+GET {{baseUrl}}/api/persons/{{createPerson.response.body.$.id}}
+
+### Change the number in the MongoDB version
+PUT {{baseUrl}}/api/persons/{{createPerson.response.body.$.id}}
+Content-Type: application/json
+
+{
+  "name": "Test Contact",
+  "number": "09-1234556"
+}
+
+### Delete the contact
+DELETE {{baseUrl}}/api/persons/{{createPerson.response.body.$.id}}
+
+### Reject an invalid MongoDB ID
+GET {{baseUrl}}/api/persons/invalid
+
+### Reject invalid fields in the MongoDB version
+POST {{baseUrl}}/api/persons
+Content-Type: application/json
+
+{
+  "name": "Al",
+  "number": "1-22334455"
+}

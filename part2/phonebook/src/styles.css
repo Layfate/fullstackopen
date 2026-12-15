@@ -1,0 +1,53 @@
+body {
+  font: 1rem/1.5 system-ui, sans-serif;
+  margin: 0;
+}
+
+main {
+  max-width: 36rem;
+  margin-inline: auto;
+  padding: 1rem;
+}
+
+label, input {
+  display: block;
+}
+
+input, button {
+  font: inherit;
+}
+
+input {
+  box-sizing: border-box;
+  width: min(100%, 18rem);
+  margin-bottom: 0.65rem;
+}
+
+.people {
+  padding: 0;
+  list-style: none;
+}
+
+.people li {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem;
+  margin-bottom: 0.5rem;
+}
+
+.notification {
+  border: 1px solid currentColor;
+  border-radius: 0.3rem;
+  padding: 0.65rem;
+}
+
+.success {
+  background: #e8f6ec;
+  color: #14552d;
+}
+
+.error {
+  background: #feeceb;
+  color: #8d1713;
+}

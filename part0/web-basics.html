@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Web fundamentals practice</title>
+    <style>
+      body {
+        max-width: 35rem;
+        margin: 3rem auto;
+        padding: 0 1rem;
+        font: 1rem/1.5 system-ui, sans-serif;
+      }
+
+      form {
+        display: grid;
+        gap: .75rem;
+        max-width: 24rem;
+      }
+
+      input, button {
+        padding: .5rem;
+        font: inherit;
+      }
+
+      button {
+        justify-self: start;
+      }
+
+      :focus-visible {
+        outline: .2rem solid #1856a7;
+        outline-offset: .15rem;
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <h1>Try a GET form</h1>
+      <p>Enter a sample value and look for it in the address bar after submitting.</p>
+      <form method="get" action="web-basics.html">
+        <label for="topic">Study topic</label>
+        <input id="topic" name="topic" required>
+        <button type="submit">Submit</button>
+      </form>
+    </main>
+  </body>
+</html>
